@@ -2,6 +2,8 @@
 
 Constitution · 3 versions, from 1990-12-11 (latest in force: 2025-12-17) · <https://courconstitutionnelle.bj/fr/docs/textes-fondamentaux>
 
+Notes de statut et de source (dispositions transitoires épuisées, loi n° 2019-40 pour la version du 7 novembre 2019) : [notes.json](notes.json).
+
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | Art. 1 | [art-001.md](art-001.md) | 1 | 2019-11-07 |
