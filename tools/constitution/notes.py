@@ -8,6 +8,9 @@
   main credits no law.
 - status: Art. 157-3 (transitional: end of the mandate of the President in office at the oath of the President
   elected in 2021) is spent; the oath falls on the fourth Sunday of May of the electoral year (Art. 153-3), 23 May 2021.
+  Art. 157-2 (mandate of the deputies elected in 2023 ends when those elected in 2026 take office) is spent: the
+  Assemblée nationale reports the tenth legislature installed on 8 February 2026. Art. 157-1 (communal councillors)
+  is not marked: no official record of the installation of the councils elected in 2026 was found.
 """
 import json
 import os
@@ -19,6 +22,13 @@ NOTES = {
          "by": "prestation de serment du Président de la République élu en 2021 (art. 157-3; art. 153-3: quatrième "
                "dimanche du mois de mai de l'année électorale)",
          "date": "2021-05-23", "source": "https://sgg.gouv.bj/doc/loi-2019-40/"},
+        {"provision": "Art. 157-2", "state": "spent",
+         "by": "entrée en fonction des députés élus en 2026 (dixième législature, installée le 8 février 2026), "
+               "terme du mandat des députés élus en 2023 (art. 157-2)",
+         "date": "2026-02-08",
+         "source": "https://assemblee-nationale.bj/index.php/2026/02/08/"
+                   "assemblee-nationale-la-dixieme-legislature-officiellement-installee/",
+         "basis": "own terms; event/date confirmed by Assemblée nationale (assemblee-nationale.bj)"},
     ],
     "notes": [
         {"provision": "version du 2019-11-07 (117 dispositions modifiées, art. 138 inséré)",
