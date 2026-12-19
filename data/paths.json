@@ -1,0 +1,15 @@
+{
+"layout": "<kind>/<year>/<number>-<title>/ (lois, decrets, ordonnances, arretes, codes, constitution, international)",
+"since": "2026-12-19",
+"note": "Every act is in the folder the builder gives it, except one moved on 2026-12-19: Loi n° 2024-09 du 20 fevrier 2024, which the builder filed under lois/204/ (the SGG title mistypes the year as 204), is in lois/2024/. paths maps its old folder to the new one; tools/on.py reads its history under both names. A new act keeps the folder the builder gives it.",
+"carry": [],
+"place": [
+[
+".+",
+"\\g<0>"
+]
+],
+"paths": {
+"lois/204/2024-09-loi-n-2024-09-du-20-fevrier-204-portant-loi-cadre": "lois/2024/2024-09-loi-n-2024-09-du-20-fevrier-204-portant-loi-cadre"
+}
+}
